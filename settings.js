@@ -17,7 +17,7 @@ $(document).ready(function () {
         'toadette', 'klunk', 'chuck', 'bubble', 'chiken', 'link', 'pikachu', 'sonic', 'samus', 'mage', 'bowsette',
         'bowsette2'];
     const extraplayericons = ['OULU', 'TURKU', 'TANPERE', 'JYVASKYLA', 'OTANIEMI', 'LAPPEEN_RANTA'];
-    const specialicons = ['misato2', 'misato', 'zerotwo', 'zerotwotwo', 'megaman', 'barret', 'kratos', 'hiire', 'Nyan', 'geralt', 'luffy', 'vanska', 'pacman'];
+    const specialicons = ['misato2', 'misato', 'zerotwo', 'zerotwotwo', 'megaman', 'barret', 'kratos', 'hiire', 'Nyan', 'geralt', 'luffy', 'vanska', 'pacman', 'fargoth'];
 
     player_menu = create_icon_buttons(playericons,specialicons,extraplayericons, player_menu);
 
@@ -299,6 +299,8 @@ $(document).ready(function () {
             $('#icon_vanska').removeClass('mystery')
         } else if (name.toLowerCase() === 'joensuu') {
             $('#icon_pacman').removeClass('mystery')
+        } else if (name.toLowerCase() === 'seinä' || name.toLowerCase() === 'seina') {
+            $('#icon_fargoth').removeClass('mystery')
         } else if (name.toLowerCase() === 'titeenit') {
             do_titeenit()
         }

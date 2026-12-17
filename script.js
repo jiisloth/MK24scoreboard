@@ -1,4 +1,4 @@
-const golden = ['megaman', 'kratos', 'barret', 'geralt', 'hiire', 'luffy', 'vanska', 'pacman'];
+const golden = ['megaman', 'kratos', 'barret', 'geralt', 'hiire', 'luffy', 'vanska', 'pacman', 'fargoth'];
 
 const socket = new WebSocket('wss://mk24.jsloth.fi:443');
 let is_online = false
